@@ -2,8 +2,8 @@ import { formatearPrecio } from "../utils/formato.js";
 
 function TarjetaTurno({ turno, onReservar}) {
   return (
-    <article className="relative overflow-hidden rounded-[18px] border border-emerald-100 bg-white p-5 shadow-sm transition hover:-translate-y-1 hover:border-emerald-200 hover:shadow-lg">
-      <span className="absolute inset-y-0 left-0 w-1 bg-emerald-600" aria-hidden="true" />
+    <article className="relative overflow-hidden rounded-lg border border-emerald-100 bg-white p-5 shadow-sm transition hover:-translate-y-1 hover:border-emerald-200 hover:shadow-lg">
+      <span className="absolute inset-y-0 left-0 bg-emerald-600" aria-hidden="true" />
       <h3 className="mb-5 text-xl font-extrabold tracking-tight text-emerald-950">{turno.cancha}</h3>
       <div className="grid gap-3 text-sm text-slate-500">
         <p className="m-0 font-semibold text-slate-700">Hora: {turno.hora}</p>

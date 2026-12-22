@@ -47,13 +47,15 @@ function DetalleClase() {
     <section className="mx-auto grid max-w-5xl items-start gap-6 md:grid-cols-[0.85fr_1fr]">
       <div className="rounded-2xl border border-emerald-100 bg-white p-6 shadow-sm sm:p-8">
         <Link to="/turnos" className="inline-flex items-center gap-2 text-sm font-extrabold text-emerald-700 no-underline hover:text-emerald-950 hover:underline focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-amber-500">← Todos los turnos</Link>
-        <p className="mb-3 mt-6 inline-flex items-center gap-2 text-xs font-extrabold tracking-[0.13em] text-emerald-700">
-          <span className="size-2 rounded-full bg-emerald-600" aria-hidden="true" />
-          DETALLE DEL TURNO
-        </p>
-        <h2 className="mb-5 text-3xl font-extrabold tracking-tight text-emerald-950">{turno.cancha}</h2>
         <div className="border-t border-emerald-50 py-4 text-slate-600">
-          <p className="m-0 font-semibold text-slate-800">Hora: {turno.hora}</p>
+          <p className="mb-0 mt-0 inline-flex items-center gap-2 text-xs font-extrabold tracking-[0.13em] text-emerald-700">
+            <span className="size-2 rounded-full bg-emerald-600" aria-hidden="true" />
+            DETALLE DEL TURNO
+          </p>                   
+        </div>
+        <h2 className="mb-2 text-3xl font-semibold tracking-tight text-emerald-950">{turno.cancha}</h2>
+        <div className="border-t border-emerald-50 py-4 text-slate-600">
+          <p className="m-0 font-bold text-slate-800">Hora: {turno.hora}</p>
         </div>
         <div className="border-t border-emerald-50 py-4 text-slate-600">
           <p className="m-0 font-bold text-emerald-950">Precio: {formatearPrecio(turno.precio)}</p>
