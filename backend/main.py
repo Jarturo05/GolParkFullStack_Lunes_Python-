@@ -1,7 +1,7 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
-from routers import turnos, reservas
+from routers import auth, turnos, reservas
 
 app = FastAPI(title="API de Golpark")
 
@@ -12,5 +12,6 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
+app.include_router(auth.router)
 app.include_router(turnos.router)
 app.include_router(reservas.router)
